@@ -39,8 +39,15 @@ GameDeck works 100% offline when **Online search** is disabled in Settings. No t
 
 ## Installation
 
-- **Via BRAT:** Add `fjordor-dev/gamedeck` in the BRAT plugin settings.
-- **Manual:** Download `main.js`, `manifest.json`, and `styles.css` from the latest GitHub Release into `<vault>/.obsidian/plugins/gamedeck/` and enable **GameDeck** in Community Plugins.
+### From Obsidian Community Plugins
+1. Open **Settings → Community plugins** in Obsidian.
+2. Click **Browse** and search for **GameDeck**.
+3. Click **Install**, then **Enable**.
+
+### Manual Installation
+1. Download `main.js`, `manifest.json`, and `styles.css` from the latest [GitHub Release](https://github.com/fjordor-dev/gamedeck/releases).
+2. Copy them into `<your-vault>/.obsidian/plugins/gamedeck/`.
+3. Reload Obsidian and enable **GameDeck** under **Settings → Community plugins**.
 
 ---
 
