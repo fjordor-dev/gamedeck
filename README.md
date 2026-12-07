@@ -16,16 +16,16 @@ A local-first game library and play journal for Obsidian. Search games across St
 ## Screenshots
 
 ### Library
-![GameDeck Library](https://raw.githubusercontent.com/fjordor-dev/gamedeck/main/assets/library.jpg)
+![GameDeck Library](assets/library.png)
 
 ### Detail Panel
-![GameDeck Detail Panel](https://raw.githubusercontent.com/fjordor-dev/gamedeck/main/assets/detail.jpg)
+![GameDeck Detail Panel](assets/detail.png)
 
 ### Find Game (Multi-Store Search)
-![GameDeck Find Game](https://raw.githubusercontent.com/fjordor-dev/gamedeck/main/assets/find-game.jpg)
+![GameDeck Find Game](assets/find-game.png)
 
 ### Preview & Create Game Note
-![GameDeck Preview](https://raw.githubusercontent.com/fjordor-dev/gamedeck/main/assets/preview.jpg)
+![GameDeck Preview](assets/preview.png)
 
 ## Network & Privacy
 
